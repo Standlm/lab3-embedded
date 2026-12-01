@@ -1,0 +1,127 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2.2 (lin64) Build 6060944 Thu Mar 06 19:10:09 MST 2025
+| Date         : Mon Nov 30 14:24:27 2026
+| Host         : kb311-01 running 64-bit unknown
+| Command      : report_cdc -details -file reports/cdc_report.txt
+| Design       : main
+| Device       : 7z007s-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+CDC Report
+
+ID      Severity  Count  Description
+------  --------  -----  -------------------------------------------------------
+CDC-3   Info         12  1-bit synchronized with ASYNC_REG property
+CDC-9   Info          3  Asynchronous reset synchronized with ASYNC_REG property
+CDC-15  Warning      64  Clock enable controlled CDC structure detected
+
+Source Clock: clk_out1_clk_wiz_0
+Destination Clock: clk_fpga_0
+CDC Type: No Common Primary Clock
+
+Row  ID      Severity  Description                                     Depth  Exception                Source (From)                       Destination (To)
+---  ------  --------  ----------------------------------------------  -----  -----------------------  ----------------------------------  --------------------------
+  1  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path               u_pi_cdc/snapshot_ack_reg/C         u_pi_cdc/ack_sync_reg[0]/D
+  2  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[0]/C     u_pi_cdc/aover_reg[0]/D
+  3  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[1]/C     u_pi_cdc/aover_reg[1]/D
+  4  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[2]/C     u_pi_cdc/aover_reg[2]/D
+  5  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[3]/C     u_pi_cdc/aover_reg[3]/D
+  6  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[4]/C     u_pi_cdc/aover_reg[4]/D
+  7  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[5]/C     u_pi_cdc/aover_reg[5]/D
+  8  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[6]/C     u_pi_cdc/aover_reg[6]/D
+  9  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[7]/C     u_pi_cdc/aover_reg[7]/D
+ 10  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[8]/C     u_pi_cdc/aover_reg[8]/D
+ 11  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[9]/C     u_pi_cdc/aover_reg[9]/D
+ 12  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[10]/C    u_pi_cdc/aover_reg[10]/D
+ 13  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[11]/C    u_pi_cdc/aover_reg[11]/D
+ 14  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[12]/C    u_pi_cdc/aover_reg[12]/D
+ 15  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[13]/C    u_pi_cdc/aover_reg[13]/D
+ 16  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[14]/C    u_pi_cdc/aover_reg[14]/D
+ 17  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[15]/C    u_pi_cdc/aover_reg[15]/D
+ 18  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[16]/C    u_pi_cdc/aover_reg[16]/D
+ 19  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[17]/C    u_pi_cdc/aover_reg[17]/D
+ 20  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[18]/C    u_pi_cdc/aover_reg[18]/D
+ 21  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[19]/C    u_pi_cdc/aover_reg[19]/D
+ 22  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[20]/C    u_pi_cdc/aover_reg[20]/D
+ 23  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[21]/C    u_pi_cdc/aover_reg[21]/D
+ 24  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[22]/C    u_pi_cdc/aover_reg[22]/D
+ 25  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[23]/C    u_pi_cdc/aover_reg[23]/D
+ 26  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[24]/C    u_pi_cdc/aover_reg[24]/D
+ 27  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[25]/C    u_pi_cdc/aover_reg[25]/D
+ 28  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[26]/C    u_pi_cdc/aover_reg[26]/D
+ 29  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[27]/C    u_pi_cdc/aover_reg[27]/D
+ 30  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[28]/C    u_pi_cdc/aover_reg[28]/D
+ 31  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[29]/C    u_pi_cdc/aover_reg[29]/D
+ 32  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[30]/C    u_pi_cdc/aover_reg[30]/D
+ 33  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_over_reg[31]/C    u_pi_cdc/aover_reg[31]/D
+ 34  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[0]/C   u_pi_cdc/atrials_reg[0]/D
+ 35  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[1]/C   u_pi_cdc/atrials_reg[1]/D
+ 36  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[2]/C   u_pi_cdc/atrials_reg[2]/D
+ 37  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[3]/C   u_pi_cdc/atrials_reg[3]/D
+ 38  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[4]/C   u_pi_cdc/atrials_reg[4]/D
+ 39  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[5]/C   u_pi_cdc/atrials_reg[5]/D
+ 40  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[6]/C   u_pi_cdc/atrials_reg[6]/D
+ 41  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[7]/C   u_pi_cdc/atrials_reg[7]/D
+ 42  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[8]/C   u_pi_cdc/atrials_reg[8]/D
+ 43  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[9]/C   u_pi_cdc/atrials_reg[9]/D
+ 44  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[10]/C  u_pi_cdc/atrials_reg[10]/D
+ 45  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[11]/C  u_pi_cdc/atrials_reg[11]/D
+ 46  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[12]/C  u_pi_cdc/atrials_reg[12]/D
+ 47  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[13]/C  u_pi_cdc/atrials_reg[13]/D
+ 48  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[14]/C  u_pi_cdc/atrials_reg[14]/D
+ 49  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[15]/C  u_pi_cdc/atrials_reg[15]/D
+ 50  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[16]/C  u_pi_cdc/atrials_reg[16]/D
+ 51  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[17]/C  u_pi_cdc/atrials_reg[17]/D
+ 52  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[18]/C  u_pi_cdc/atrials_reg[18]/D
+ 53  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[19]/C  u_pi_cdc/atrials_reg[19]/D
+ 54  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[20]/C  u_pi_cdc/atrials_reg[20]/D
+ 55  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[21]/C  u_pi_cdc/atrials_reg[21]/D
+ 56  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[22]/C  u_pi_cdc/atrials_reg[22]/D
+ 57  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[23]/C  u_pi_cdc/atrials_reg[23]/D
+ 58  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[24]/C  u_pi_cdc/atrials_reg[24]/D
+ 59  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[25]/C  u_pi_cdc/atrials_reg[25]/D
+ 60  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[26]/C  u_pi_cdc/atrials_reg[26]/D
+ 61  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[27]/C  u_pi_cdc/atrials_reg[27]/D
+ 62  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[28]/C  u_pi_cdc/atrials_reg[28]/D
+ 63  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[29]/C  u_pi_cdc/atrials_reg[29]/D
+ 64  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[30]/C  u_pi_cdc/atrials_reg[30]/D
+ 65  CDC-15  Warning   Clock enable controlled CDC structure detected      0  Max Delay Datapath Only  u_pi_cdc/snapshot_trials_reg[31]/C  u_pi_cdc/atrials_reg[31]/D
+
+Source Clock: clk_fpga_0
+Destination Clock: clk_out1_clk_wiz_0
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                              Depth  Exception   Source (From)                                                               Destination (To)
+---  -----  --------  -------------------------------------------------------  -----  ----------  --------------------------------------------------------------------------  ------------------------------
+  1  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  design_main_inst/axil_regs_0/inst/registers_reg[1]/C                        u_pi_cdc/req_sync_reg[0]/D
+  2  CDC-9  Info      Asynchronous reset synchronized with ASYNC_REG property      2  None        design_main_inst/proc_sys_reset_0/U0/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N/C  u_pi_cdc/reset_sync_reg[0]/CLR
+  3  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  design_main_inst/axil_regs_0/inst/registers_reg[0]/C                        u_pi_cdc/run_sync_reg[0]/D
+
+Source Clock: dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/SERIES7_BSCAN.bscan_inst/TCK
+Destination Clock: clk_out1_clk_wiz_0
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                              Depth  Exception   Source (From)                                                                                            Destination (To)
+---  -----  --------  -------------------------------------------------------  -----  ----------  -------------------------------------------------------------------------------------------------------  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  1  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD1/icn_cmd_en_temp_reg/C       dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD1/ctl_reg_en_1_reg[0]/D
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD2/icn_cmd_en_temp_reg/C       dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD2/stat_reg_ld_reg[0]/D
+  3  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD3/icn_cmd_en_temp_reg/C       dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD3/stat_reg_ld_reg[0]/D
+  4  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD4/icn_cmd_en_temp_reg/C       dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD4/ctl_reg_en_1_reg[0]/D
+  5  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD5/icn_cmd_en_temp_reg/C       dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD5/ctl_reg_en_1_reg[0]/D
+  6  CDC-9  Info      Asynchronous reset synchronized with ASYNC_REG property      2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/wrdata_rst_reg/C                   dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD6_WR/U_WR_FIFO/SUBCORE_FIFO.xsdbm_v3_0_3_wrfifo_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/ngwrdrst.grst.g7serrst.rst_rd_reg1_reg/PRE
+  7  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD7_CTL/icn_cmd_en_temp_reg/C   dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD7_CTL/ctl_reg_en_1_reg[0]/D
+  8  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD7_STAT/icn_cmd_en_temp_reg/C  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD7_STAT/stat_reg_ld_reg[0]/D
+  9  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/icn_cmd_en_reg[5]/C                dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/icn_cmd_en_5_temp_reg/D
+
+Source Clock: clk_out1_clk_wiz_0
+Destination Clock: dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/SERIES7_BSCAN.bscan_inst/TCK
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                              Depth  Exception   Source (From)                                                                                  Destination (To)
+---  -----  --------  -------------------------------------------------------  -----  ----------  ---------------------------------------------------------------------------------------------  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  1  CDC-9  Info      Asynchronous reset synchronized with ASYNC_REG property      2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/rddata_rst_reg/C         dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD6_RD/U_RD_FIFO/SUBCORE_FIFO.xsdbm_v3_0_3_rdfifo_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/ngwrdrst.grst.g7serrst.rst_rd_reg1_reg/PRE
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD1/ctl_reg_reg[0]/C  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/ma_rst_1_reg/D
+
