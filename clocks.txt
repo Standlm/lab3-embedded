@@ -1,0 +1,64 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2.2 (lin64) Build 6060944 Thu Mar 06 19:10:09 MST 2025
+| Date         : Tue Dec  1 16:45:44 2026
+| Host         : kb311-01 running 64-bit unknown
+| Command      : report_clocks -file clocks.txt
+| Design       : main
+| Device       : 7z007s-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Clock Report
+
+
+Attributes
+  P: Propagated
+  G: Generated
+  A: Auto-derived
+  R: Renamed
+  V: Virtual
+  I: Inverted
+  S: Pin phase-shifted with Latency mode
+
+Clock               Period(ns)  Waveform(ns)    Attributes  Sources
+clk_fpga_0          20.000      {0.000 10.000}  P           {design_main_inst/processing_system7_0/inst/PS7_i/FCLKCLK[0]}
+eth_clk_125MHz      8.000       {0.000 4.000}   P           {eth_clk_125MHz}
+clk_out1_clk_wiz_0  20.000      {0.000 10.000}  P,G,A       {clock_inst/inst/mmcm_adv_inst/CLKOUT0}
+clkfbout_clk_wiz_0  8.000       {0.000 4.000}   P,G,A       {clock_inst/inst/mmcm_adv_inst/CLKFBOUT}
+
+
+====================================================
+Generated Clocks
+====================================================
+
+Generated Clock     : clk_out1_clk_wiz_0
+Master Source       : clock_inst/inst/mmcm_adv_inst/CLKIN1
+Master Clock        : eth_clk_125MHz
+Edges               : {1 2 3}
+Edge Shifts(ns)     : {0.000 6.000 12.000}
+Generated Sources   : {clock_inst/inst/mmcm_adv_inst/CLKOUT0}
+
+Generated Clock     : clkfbout_clk_wiz_0
+Master Source       : clock_inst/inst/mmcm_adv_inst/CLKIN1
+Master Clock        : eth_clk_125MHz
+Multiply By         : 1
+Generated Sources   : {clock_inst/inst/mmcm_adv_inst/CLKFBOUT}
+
+
+
+====================================================
+User Uncertainty
+====================================================
+
+
+
+====================================================
+User Jitter
+====================================================
+
+Clock           Jitter(ns)
+clk_fpga_0      0.600
+eth_clk_125MHz  0.080
+
